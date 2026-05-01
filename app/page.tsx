@@ -71,8 +71,55 @@ function StarRating({ count }: { count: number }) {
 }
 
 export default function Home() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    name: "Cupertino Auto Tech",
+    url: "https://cupertino-auto-tech.vercel.app",
+    telephone: "+1-408-777-8579",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "10073 Imperial Ave",
+      addressLocality: "Cupertino",
+      addressRegion: "CA",
+      postalCode: "95014",
+      addressCountry: "US",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 37.323,
+      longitude: -122.0322,
+    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        opens: "08:00",
+        closes: "17:30",
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: "Saturday",
+        opens: "09:00",
+        closes: "16:00",
+      },
+    ],
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: "4.8",
+      reviewCount: "54",
+    },
+    priceRange: "$$",
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       {/* Header */}
       <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-cream-dark">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">

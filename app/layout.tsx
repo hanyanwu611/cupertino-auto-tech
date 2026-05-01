@@ -18,6 +18,21 @@ export const metadata: Metadata = {
   title: "Cupertino Auto Tech — Honest Auto Repair Since Day One",
   description:
     "Trusted auto repair in Cupertino, CA. 4.8★ on Google. Fair pricing, honest diagnostics, and a team that treats you like family. Call (408) 777-8579.",
+  openGraph: {
+    title: "Cupertino Auto Tech — Honest Auto Repair Since Day One",
+    description:
+      "Trusted auto repair in Cupertino, CA. 4.8★ on Google. Fair pricing, honest diagnostics, and a team that treats you like family. Call (408) 777-8579.",
+    url: "https://cupertino-auto-tech.vercel.app",
+    siteName: "Cupertino Auto Tech",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Cupertino Auto Tech — Honest Auto Repair Since Day One",
+    description:
+      "Trusted auto repair in Cupertino, CA. 4.8★ on Google. Fair pricing, honest diagnostics, and a team that treats you like family. Call (408) 777-8579.",
+  },
 };
 
 export default function RootLayout({
